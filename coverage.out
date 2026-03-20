@@ -1,0 +1,12 @@
+mode: set
+go-with-tests/main.go:3.29,5.33 2 1
+go-with-tests/main.go:5.33,7.3 1 1
+go-with-tests/main.go:8.2,8.12 1 1
+go-with-tests/main.go:10.14,12.2 0 0
+go-with-tests/iteration/repeat.go:8.38,10.25 2 1
+go-with-tests/iteration/repeat.go:10.25,12.3 1 1
+go-with-tests/iteration/repeat.go:13.2,15.26 2 1
+go-with-tests/integers/integers.go:3.24,5.2 1 1
+go-with-tests/slices/slice.go:3.36,4.33 1 1
+go-with-tests/slices/slice.go:4.33,6.3 1 1
+go-with-tests/slices/slice.go:7.2,7.8 1 1
